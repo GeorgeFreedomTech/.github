@@ -29,13 +29,13 @@ Modular perimeter monitoring for off-grid locations.
 * **Tech:** LoRaWAN / ESP-NOW communication.
 
 #### 3. [Education & Training]
-**Study Materials for Python:**
+* **Study Materials for Python:**
   * **Python Foundantions** https://github.com/GeorgeFreedomTech/Python-Foundations-Course
   * **Python Intermediate** https://github.com/GeorgeFreedomTech/Python-Intermediate-Course
   * **Python Advanced** https://github.com/GeorgeFreedomTech/Python-Advanced-Course
-**Study Materials for Flask**
+* **Study Materials for Flask**
   * **Flask & Web App Architecture** https://github.com/GeorgeFreedomTech/Flask-Apps-Architecture-Course
-**Study Materials for Streamlit:**
+* **Study Materials for Streamlit:**
   * **Data Analysis & Visulization** https://github.com/GeorgeFreedomTech/Streamlit-Data-Analysis-and-Visualization-Course
 
 * **Focus:** From "Zero to Hero" in Python, Data Analysis, and Systems Thinking.
