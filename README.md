@@ -6,8 +6,8 @@ Welcome to the open-source hub of **George Freedom**. This organization hosts fu
 
 ### 🛠️ Tech Stack & Focus
 * **Languages & Web:** Python, MicroPython, HTML5, CSS3 (Pico CSS)
-* **Data & Analytics:** Pandas, NumPy, Matplotlib, SQLite
-* **Frameworks:** Flask, Streamlit
+* **Data & Analytics:** Pandas, NumPy, Matplotlib, SQLite, DuckDB
+* **Frameworks:** Flask, Streamlit, FastAPI
 * **Hardware & IoT:** ESP32 microcontrollers, Sensors, Local data protocols
 
 ---
@@ -27,6 +27,7 @@ Welcome to the open-source hub of **George Freedom**. This organization hosts fu
     *   [Python Advanced Course](https://github.com/GeorgeFreedomTech/Python-Advanced-Course) – Object-Oriented Design (OOP) and software principles for scalable code.
 *   **[Flask Mission Control](https://github.com/GeorgeFreedomTech/Flask-Apps-Architecture-Course)** – A practical backend engineering course focused on web application architecture, SQLAlchemy databases, and REST APIs.
 *   **[Streamlit Data Control](https://github.com/GeorgeFreedomTech/Streamlit-Data-Analysis-and-Visualization-Course)** – A hands-on training module for processing raw data streams and building interactive dashboards using NumPy, Pandas, and Matplotlib.
+*    **[FastAPI Core Engine](https://github.com/GeorgeFreedomTech/FastAPI-Course)** – A practical, hands-on course covering FastAPI, Pydantic validation, dual-database architecture (SQLite + DuckDB), and cloud deployment.
 
 ---
 
