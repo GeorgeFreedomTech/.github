@@ -22,8 +22,8 @@ Welcome to the open-source hub of **George Freedom**. This organization hosts fu
 
 #### 2. Developed IT Curricula & Training
 *   **Python Programming Series** – Complete multi-level curriculum packages delivered via Jupyter Notebooks:
-    *   [Python Foundations Course](https://github.com/GeorgeFreedomTech/Python-Foundations-Course) – Core concepts, variables, loops, and automation basics.
-    *   [Python Intermediate Course](https://github.com/GeorgeFreedomTech/Python-Intermediate-Course) – Applied techniques, file systems, and web reconnaissance.
+    *   [Python Foundations Course](https://github.com/GeorgeFreedomTech/Python-Foundations-Course) – Core concepts, variables, loops, conditions, functions and automation basics.
+    *   [Python Intermediate Course](https://github.com/GeorgeFreedomTech/Python-Intermediate-Course) – Professional techniques, advanced libraries, file system, web scraping and basic data processing.
     *   [Python Advanced Course](https://github.com/GeorgeFreedomTech/Python-Advanced-Course) – Object-Oriented Programming (OOP) and software principles for scalable code.
 *   **[Flask Mission Control](https://github.com/GeorgeFreedomTech/Flask-Apps-Architecture-Course)** – A practical backend engineering course focused on web application architecture, SQLAlchemy databases, and REST APIs.
 *   **[Streamlit Data Control](https://github.com/GeorgeFreedomTech/Streamlit-Data-Analysis-and-Visualization-Course)** – A hands-on training module for processing raw data streams and building interactive dashboards using NumPy, Pandas, and Matplotlib.
