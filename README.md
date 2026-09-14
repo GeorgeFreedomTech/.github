@@ -24,14 +24,14 @@ Welcome to the open-source hub of **George Freedom**. This organization hosts fu
 *   **Python Programming Series** – Complete multi-level curriculum packages delivered via Jupyter Notebooks:
     *   [Python Foundations Course](https://github.com/GeorgeFreedomTech/Python-Foundations-Course) – Core concepts, variables, loops, and automation basics.
     *   [Python Intermediate Course](https://github.com/GeorgeFreedomTech/Python-Intermediate-Course) – Applied techniques, file systems, and web reconnaissance.
-    *   [Python Advanced Course](https://github.com/GeorgeFreedomTech/Python-Advanced-Course) – Object-Oriented Design (OOP) and software principles for scalable code.
+    *   [Python Advanced Course](https://github.com/GeorgeFreedomTech/Python-Advanced-Course) – Object-Oriented Programming (OOP) and software principles for scalable code.
 *   **[Flask Mission Control](https://github.com/GeorgeFreedomTech/Flask-Apps-Architecture-Course)** – A practical backend engineering course focused on web application architecture, SQLAlchemy databases, and REST APIs.
 *   **[Streamlit Data Control](https://github.com/GeorgeFreedomTech/Streamlit-Data-Analysis-and-Visualization-Course)** – A hands-on training module for processing raw data streams and building interactive dashboards using NumPy, Pandas, and Matplotlib.
 *    **[FastAPI Core Engine](https://github.com/GeorgeFreedomTech/FastAPI-Course)** – A practical, hands-on course covering FastAPI, Pydantic validation, dual-database architecture (SQLite + DuckDB), and cloud deployment.
 
 ---
 
-### 📫 Connect & Case Studies
-* 🌐 **Main Website:** [georgefreedom.com](https://georgefreedom.com/)
-* 💼 **LinkedIn Profile:** [linkedin.com/in/georgefreedom](https://www.linkedin.com/in/georgefreedom/)
-* 📝 **Technical Blog:** [georgefreedom.com/blog-articles](https://georgefreedom.com/blog-articles/)
+### 📫 Connect
+* 💼 **LinkedIn Profile:** [LinkedIn](https://www.linkedin.com/in/georgefreedom/)
+* 📝 **Technical Blog:** [Blog](https://georgefreedom.com/blog-articles/)
+* 🧭 **Portfolio & Projects** [Dashboard](https://dashboard.georgefreedom.com/)
