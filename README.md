@@ -32,6 +32,6 @@ Welcome to the open-source hub of **George Freedom**. This organization hosts fu
 ---
 
 ### 📫 Connect
-* 💼 **LinkedIn Profile:** [LinkedIn](https://www.linkedin.com/in/georgefreedom/)
-* 📝 **Technical Blog:** [Blog](https://georgefreedom.com/blog-articles/)
-* 🧭 **Portfolio & Projects** [Dashboard](https://dashboard.georgefreedom.com/)
+* 💼 **[LinkedIn Profile](https://www.linkedin.com/in/georgefreedom/)**
+* 📝 **[Technical Blog](https://georgefreedom.com/blog/)**
+* 🧭 **[Portfolio & Projects](https://dashboard.georgefreedom.com/)**
